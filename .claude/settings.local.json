@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:developers.google.com)",
+      "WebFetch(domain:supabase.com)",
+      "WebFetch(domain:letterboxd.com)",
+      "WebFetch(domain:www.color-hex.com)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest add:*)"
+    ]
+  }
+}
